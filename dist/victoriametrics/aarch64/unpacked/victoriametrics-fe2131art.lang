@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the VictoriaMetrics TOS 7 Docker application.
+# File name MUST be: victoriametrics.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# fe2131-art is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "VictoriaMetrics"
+auth = "fe2131-art"
+descript = "VictoriaMetrics 是 TerraMaster NAS 上的开源时序数据库，用于监控指标，内置网页界面（vmui）和兼容 Prometheus 的查询 API。基于官方 VictoriaMetrics 容器镜像打包（Apache-2.0），单个容器；数据保存在 TOS 数据文件夹中，请随 NAS 的其他数据一起备份。数据保留期设置为 12 个月。没有身份验证且连接为明文 HTTP，任何能访问该端口的人都可以读取和写入全部指标。请仅在可信局域网中使用，切勿暴露到互联网。"
+
+[zh-hk]
+name = "VictoriaMetrics"
+auth = "fe2131-art"
+descript = "VictoriaMetrics 是 TerraMaster NAS 上的開源時序資料庫，用於監控指標，內建網頁介面（vmui）和相容 Prometheus 的查詢 API。基於官方 VictoriaMetrics 容器映像打包（Apache-2.0），單個容器；資料保存在 TOS 資料資料夾中，請隨 NAS 的其他資料一起備份。資料保留期設定為 12 個月。沒有身分驗證且連線為明文 HTTP，任何能存取該連接埠的人都可以讀取和寫入全部指標。請僅在可信區域網路中使用，切勿暴露到網際網路。"
+
+[en-us]
+name = "VictoriaMetrics"
+auth = "fe2131-art"
+descript = "VictoriaMetrics is an open-source time-series database for monitoring metrics on your TerraMaster NAS, with a built-in web interface (vmui) and a Prometheus-compatible query API. Packaged from the official VictoriaMetrics container image (Apache-2.0), a single container; data is stored in the TOS data folder, so back it up with the rest of your NAS data. Retention is set to 12 months. There is no authentication and the connection is plain HTTP, so anyone who can reach the port can read and write all metrics. Trusted LAN only, never expose it to the internet."
+
+[ko-kr]
+name = "VictoriaMetrics"
+auth = "fe2131-art"
+descript = "VictoriaMetrics는 TerraMaster NAS에서 모니터링 지표를 저장하는 오픈소스 시계열 데이터베이스로, 웹 인터페이스(vmui)와 Prometheus 호환 쿼리 API가 내장되어 있습니다. 공식 VictoriaMetrics 컨테이너 이미지(Apache-2.0)로 패키징된 단일 컨테이너이며, 데이터는 TOS 데이터 폴더에 저장되므로 NAS의 다른 데이터와 함께 백업하십시오. 보존 기간은 12개월로 설정되어 있습니다. 인증이 없고 연결은 평문 HTTP이므로 포트에 접근할 수 있는 누구나 모든 지표를 읽고 쓸 수 있습니다. 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마십시오."
+
+[ja-jp]
+name = "VictoriaMetrics"
+auth = "fe2131-art"
+descript = "VictoriaMetrics は TerraMaster NAS 上で監視メトリクスを保存できるオープンソースの時系列データベースで、Web インターフェース（vmui）と Prometheus 互換のクエリ API を内蔵しています。公式 VictoriaMetrics コンテナイメージ（Apache-2.0）でパッケージングした単一コンテナで、データは TOS データフォルダに保存されるため、NAS の他のデータと一緒にバックアップしてください。保持期間は 12 か月に設定されています。認証はなく接続は平文 HTTP のため、ポートに到達できる人は誰でも全メトリクスの読み書きができます。信頼できる LAN 内でのみ使用し、インターネットに公開しないでください。"
+
+[de-de]
+name = "VictoriaMetrics"
+auth = "fe2131-art"
+descript = "VictoriaMetrics ist eine Open-Source-Zeitreihendatenbank für Monitoring-Metriken auf Ihrem TerraMaster NAS, mit integrierter Weboberfläche (vmui) und Prometheus-kompatibler Abfrage-API. Gepackt aus dem offiziellen VictoriaMetrics-Container-Image (Apache-2.0), ein einzelner Container; Daten liegen im TOS-Datenordner, sichern Sie ihn mit den übrigen NAS-Daten. Die Aufbewahrung ist auf 12 Monate eingestellt. Es gibt keine Authentifizierung und die Verbindung ist unverschlüsseltes HTTP, sodass jeder mit Zugriff auf den Port alle Metriken lesen und schreiben kann. Nur in einem vertrauenswürdigen LAN, niemals ins Internet freigeben."
+
+[fr-fr]
+name = "VictoriaMetrics"
+auth = "fe2131-art"
+descript = "VictoriaMetrics est une base de données de séries temporelles open source pour les métriques de supervision sur votre NAS TerraMaster, avec interface Web intégrée (vmui) et API de requêtes compatible Prometheus. Package créé à partir de l'image de conteneur officielle VictoriaMetrics (Apache-2.0), un seul conteneur ; les données sont stockées dans le dossier de données TOS, sauvegardez-le avec le reste de vos données NAS. La rétention est réglée sur 12 mois. Il n'y a aucune authentification et la connexion est en HTTP non chiffré, donc toute personne pouvant atteindre le port peut lire et écrire toutes les métriques. Réseau local de confiance uniquement, ne l'exposez jamais à Internet."
+
+[it-it]
+name = "VictoriaMetrics"
+auth = "fe2131-art"
+descript = "VictoriaMetrics è un database di serie temporali open source per le metriche di monitoraggio sul tuo NAS TerraMaster, con interfaccia Web integrata (vmui) e API di query compatibile con Prometheus. Pacchetto basato sull'immagine container ufficiale VictoriaMetrics (Apache-2.0), un singolo container; i dati sono archiviati nella cartella dati TOS, quindi eseguine il backup con il resto dei dati del NAS. La conservazione è impostata a 12 mesi. Non c'è autenticazione e la connessione è HTTP in chiaro, quindi chiunque possa raggiungere la porta può leggere e scrivere tutte le metriche. Solo su LAN fidata, non esporlo mai a Internet."
+
+[es-es]
+name = "VictoriaMetrics"
+auth = "fe2131-art"
+descript = "VictoriaMetrics es una base de datos de series temporales de código abierto para métricas de monitorización en tu NAS TerraMaster, con interfaz web integrada (vmui) y API de consultas compatible con Prometheus. Empaquetado desde la imagen de contenedor oficial de VictoriaMetrics (Apache-2.0), un solo contenedor; los datos se guardan en la carpeta de datos de TOS, así que haz copia de seguridad junto con el resto de tus datos del NAS. La retención está fijada en 12 meses. No hay autenticación y la conexión es HTTP sin cifrar, así que cualquiera que pueda llegar al puerto puede leer y escribir todas las métricas. Solo en una LAN de confianza, nunca lo expongas a Internet."
+
+[hu-hu]
+name = "VictoriaMetrics"
+auth = "fe2131-art"
+descript = "A VictoriaMetrics nyílt forráskódú idősor-adatbázis a TerraMaster NAS megfigyelési metrikáihoz, beépített webes felülettel (vmui) és Prometheus-kompatibilis lekérdezési API-val. A hivatalos VictoriaMetrics konténerkép (Apache-2.0) alapján csomagolva, egyetlen konténer; az adatok a TOS adatmappájában tárolódnak, készítsen róluk biztonsági másolatot a NAS többi adatával együtt. A megőrzés 12 hónapra van beállítva. Nincs hitelesítés és a kapcsolat titkosítatlan HTTP, így aki eléri a portot, minden metrikát olvashat és írhat. Csak megbízható LAN-on, soha ne tegye ki az internetnek."
+
+[pl-pl]
+name = "VictoriaMetrics"
+auth = "fe2131-art"
+descript = "VictoriaMetrics to otwarta baza danych szeregów czasowych do metryk monitorowania na Twoim NAS TerraMaster, z wbudowanym interfejsem webowym (vmui) i API zapytań zgodnym z Prometheus. Pakiet oparty na oficjalnym obrazie kontenera VictoriaMetrics (Apache-2.0), jeden kontener; dane są przechowywane w folderze danych TOS, więc twórz ich kopię zapasową wraz z resztą danych NAS. Retencja jest ustawiona na 12 miesięcy. Nie ma uwierzytelniania, a połączenie to niezaszyfrowany HTTP, więc każdy, kto może dotrzeć do portu, może odczytywać i zapisywać wszystkie metryki. Tylko w zaufanej sieci LAN, nigdy nie wystawiaj go do internetu."
+
+[tr-tr]
+name = "VictoriaMetrics"
+auth = "fe2131-art"
+descript = "VictoriaMetrics, TerraMaster NAS'ınızda izleme metrikleri için yerleşik web arayüzüne (vmui) ve Prometheus uyumlu sorgu API'sine sahip açık kaynaklı bir zaman serisi veritabanıdır. Resmi VictoriaMetrics konteyner imajından (Apache-2.0) paketlenmiş tek bir konteynerdir; veriler TOS veri klasöründe saklanır, bu yüzden NAS verilerinizin geri kalanıyla birlikte yedekleyin. Saklama süresi 12 ay olarak ayarlanmıştır. Kimlik doğrulama yoktur ve bağlantı şifresiz HTTP'dir, bu nedenle bağlantı noktasına ulaşabilen herkes tüm metrikleri okuyabilir ve yazabilir. Yalnızca güvenilir LAN'da kullanın, asla internete açmayın."
+
+[ru-ru]
+name = "VictoriaMetrics"
+auth = "fe2131-art"
+descript = "VictoriaMetrics — открытая база данных временных рядов для метрик мониторинга на вашем NAS TerraMaster со встроенным веб-интерфейсом (vmui) и API запросов, совместимым с Prometheus. Пакет собран из официального образа контейнера VictoriaMetrics (Apache-2.0), один контейнер; данные хранятся в папке данных TOS, поэтому делайте её резервную копию вместе с остальными данными NAS. Срок хранения установлен на 12 месяцев. Аутентификации нет, а соединение — незашифрованный HTTP, поэтому любой, кто может достичь порта, может читать и записывать все метрики. Только в доверенной локальной сети, никогда не публикуйте в интернет."
+
+[pt-pt]
+name = "VictoriaMetrics"
+auth = "fe2131-art"
+descript = "O VictoriaMetrics é uma base de dados de séries temporais de código aberto para métricas de monitorização no seu NAS TerraMaster, com interface Web integrada (vmui) e API de consultas compatível com Prometheus. Empacotado a partir da imagem de contentor oficial do VictoriaMetrics (Apache-2.0), um único contentor; os dados são guardados na pasta de dados TOS, por isso faça cópia de segurança juntamente com o resto dos dados do NAS. A retenção está definida para 12 meses. Não há autenticação e a ligação é HTTP sem encriptação, pelo que qualquer pessoa que consiga chegar à porta pode ler e escrever todas as métricas. Apenas numa LAN de confiança, nunca o exponha à Internet."
+
+[cs-cz]
+name = "VictoriaMetrics"
+auth = "fe2131-art"
+descript = "VictoriaMetrics je open-source databáze časových řad pro monitorovací metriky na vašem NAS TerraMaster s vestavěným webovým rozhraním (vmui) a dotazovacím API kompatibilním s Prometheus. Balíček vytvořený z oficiálního kontejnerového obrazu VictoriaMetrics (Apache-2.0), jeden kontejner; data jsou uložena ve složce dat TOS, zálohujte ji tedy spolu se zbytkem dat NAS. Retence je nastavena na 12 měsíců. Není zde žádné ověřování a připojení je nešifrované HTTP, takže kdokoli, kdo se dostane na port, může číst a zapisovat všechny metriky. Pouze v důvěryhodné síti LAN, nikdy jej nevystavujte internetu."
+
+[da-dk]
+name = "VictoriaMetrics"
+auth = "fe2131-art"
+descript = "VictoriaMetrics er en open source tidsseriedatabase til overvågningsmetrikker på din TerraMaster NAS med indbygget webgrænseflade (vmui) og Prometheus-kompatibel forespørgsels-API. Pakket fra det officielle VictoriaMetrics-containerimage (Apache-2.0), en enkelt container; data gemmes i TOS-data-mappen, så sikkerhedskopiér den sammen med resten af dine NAS-data. Opbevaringen er sat til 12 måneder. Der er ingen godkendelse, og forbindelsen er ukrypteret HTTP, så enhver, der kan nå porten, kan læse og skrive alle metrikker. Kun på et betroet LAN, eksponér den aldrig mod internettet."
+
+[nl-nl]
+name = "VictoriaMetrics"
+auth = "fe2131-art"
+descript = "VictoriaMetrics is een open-source tijdreekdatabase voor monitoringmetrieken op uw TerraMaster NAS, met ingebouwde webinterface (vmui) en Prometheus-compatibele query-API. Verpakt vanuit de officiële VictoriaMetrics-containerimage (Apache-2.0), één container; gegevens worden opgeslagen in de TOS-gegevensmap, maak er dus een back-up van samen met de rest van uw NAS-gegevens. De retentie is ingesteld op 12 maanden. Er is geen authenticatie en de verbinding is onversleuteld HTTP, dus iedereen die de poort kan bereiken, kan alle metrieken lezen en schrijven. Alleen op een vertrouwd LAN, stel hem nooit bloot aan internet."
+
+[nb-no]
+name = "VictoriaMetrics"
+auth = "fe2131-art"
+descript = "VictoriaMetrics er en åpen kildekode tidsseriedatabase for overvåkingsmetrikker på TerraMaster NAS-en din, med innebygd webgrensesnitt (vmui) og Prometheus-kompatibel spørrings-API. Pakket fra det offisielle VictoriaMetrics-containerbildet (Apache-2.0), én container; data lagres i TOS-datamappen, så sikkerhetskopier den sammen med resten av NAS-dataene dine. Oppbevaringen er satt til 12 måneder. Det er ingen autentisering og tilkoblingen er ukryptert HTTP, så alle som kan nå porten kan lese og skrive alle metrikker. Kun på et pålitelig LAN, eksponer den aldri mot internett."
+
+[sv-se]
+name = "VictoriaMetrics"
+auth = "fe2131-art"
+descript = "VictoriaMetrics är en tidsseriedatabas med öppen källkod för övervakningsmått på din TerraMaster NAS, med inbyggt webgränssnitt (vmui) och Prometheus-kompatibelt fråge-API. Paketerad från den officiella VictoriaMetrics-containerbilden (Apache-2.0), en enda container; data lagras i TOS-datamappen, så säkerhetskopiera den tillsammans med resten av dina NAS-data. Lagringstiden är satt till 12 månader. Det finns ingen autentisering och anslutningen är okrypterad HTTP, så alla som kan nå porten kan läsa och skriva alla mått. Endast på ett betrott LAN, exponera den aldrig mot internet."
+
+[el-gr]
+name = "VictoriaMetrics"
+auth = "fe2131-art"
+descript = "Το VictoriaMetrics είναι μια βάση δεδομένων χρονοσειρών ανοιχτού κώδικα για μετρήσεις παρακολούθησης στο TerraMaster NAS σας, με ενσωματωμένη διεπαφή web (vmui) και API ερωτημάτων συμβατό με Prometheus. Πακεταρισμένο από την επίσημη εικόνα container VictoriaMetrics (Apache-2.0), ένα container· τα δεδομένα αποθηκεύονται στον φάκελο δεδομένων TOS, οπότε δημιουργήστε αντίγραφο ασφαλείας μαζί με τα υπόλοιπα δεδομένα του NAS. Η διατήρηση έχει οριστεί σε 12 μήνες. Δεν υπάρχει έλεγχος ταυτότητας και η σύνδεση είναι μη κρυπτογραφημένο HTTP, οπότε όποιος μπορεί να φτάσει στη θύρα μπορεί να διαβάσει και να γράψει όλες τις μετρήσεις. Μόνο σε αξιόπιστο LAN, μην το εκθέτετε ποτέ στο διαδίκτυο."
+
+[ro-ro]
+name = "VictoriaMetrics"
+auth = "fe2131-art"
+descript = "VictoriaMetrics este o bază de date de serii temporale cu sursă deschisă pentru metrici de monitorizare pe NAS-ul TerraMaster, cu interfață Web integrată (vmui) și API de interogare compatibil cu Prometheus. Pachet creat din imaginea oficială de container VictoriaMetrics (Apache-2.0), un singur container; datele sunt stocate în folderul de date TOS, așa că faceți backup împreună cu restul datelor NAS. Retenția este setată la 12 luni. Nu există autentificare, iar conexiunea este HTTP necriptat, deci oricine poate ajunge la port poate citi și scrie toate metricile. Doar într-un LAN de încredere, nu îl expuneți niciodată la internet."
+
+[th-th]
+name = "VictoriaMetrics"
+auth = "fe2131-art"
+descript = "VictoriaMetrics คือฐานข้อมูลอนุกรมเวลาโอเพนซอร์สสำหรับเมตริกการตรวจสอบบน TerraMaster NAS ของคุณ พร้อมอินเทอร์เฟซเว็บในตัว (vmui) และ API คิวรีที่เข้ากันได้กับ Prometheus แพ็กเกจจากอิมเมจคอนเทนเนอร์ VictoriaMetrics อย่างเป็นทางการ (Apache-2.0) คอนเทนเนอร์เดียว ข้อมูลถูกเก็บในโฟลเดอร์ข้อมูล TOS ดังนั้นสำรองข้อมูลพร้อมกับข้อมูล NAS ส่วนที่เหลือ ระยะเวลาเก็บข้อมูลตั้งไว้ 12 เดือน ไม่มีการยืนยันตัวตนและการเชื่อมต่อเป็น HTTP ไม่เข้ารหัส ดังนั้นใครก็ตามที่เข้าถึงพอร์ตได้สามารถอ่านและเขียนเมตริกทั้งหมดได้ ใช้เฉพาะใน LAN ที่เชื่อถือได้เท่านั้น อย่าเปิดสู่อินเทอร์เน็ต"
+
+[vi-vn]
+name = "VictoriaMetrics"
+auth = "fe2131-art"
+descript = "VictoriaMetrics là cơ sở dữ liệu chuỗi thời gian mã nguồn mở cho các số liệu giám sát trên NAS TerraMaster của bạn, với giao diện web tích hợp (vmui) và API truy vấn tương thích Prometheus. Đóng gói từ hình ảnh container VictoriaMetrics chính thức (Apache-2.0), một container duy nhất; dữ liệu được lưu trong thư mục dữ liệu TOS, vì vậy hãy sao lưu cùng với phần còn lại của dữ liệu NAS. Thời gian lưu giữ được đặt là 12 tháng. Không có xác thực và kết nối là HTTP không mã hóa, vì vậy bất kỳ ai có thể truy cập cổng đều có thể đọc và ghi mọi số liệu. Chỉ dùng trong LAN đáng tin cậy, không bao giờ đưa ra internet."
+
+[id-id]
+name = "VictoriaMetrics"
+auth = "fe2131-art"
+descript = "VictoriaMetrics adalah database deret waktu sumber terbuka untuk metrik pemantauan di NAS TerraMaster Anda, dengan antarmuka web bawaan (vmui) dan API kueri yang kompatibel dengan Prometheus. Dikemas dari image container resmi VictoriaMetrics (Apache-2.0), satu container; data disimpan di folder data TOS, jadi cadangkan bersama data NAS lainnya. Retensi diatur ke 12 bulan. Tidak ada autentikasi dan koneksinya adalah HTTP tanpa enkripsi, sehingga siapa pun yang dapat mencapai port dapat membaca dan menulis semua metrik. Hanya di LAN tepercaya, jangan pernah mengeksposnya ke internet."
+
+[ar-sa]
+name = "VictoriaMetrics"
+auth = "fe2131-art"
+descript = "VictoriaMetrics هي قاعدة بيانات سلاسل زمنية مفتوحة المصدر لمقاييس المراقبة على TerraMaster NAS، مع واجهة ويب مدمجة (vmui) وواجهة برمجة استعلام متوافقة مع Prometheus. مُحزَّمة من صورة حاوية VictoriaMetrics الرسمية (Apache-2.0)، حاوية واحدة؛ تُحفظ البيانات في مجلد بيانات TOS، لذا انسخه احتياطيًا مع بقية بيانات NAS. مدة الاحتفاظ مضبوطة على 12 شهرًا. لا توجد مصادقة والاتصال HTTP غير مشفر، لذا يمكن لأي شخص يصل إلى المنفذ قراءة جميع المقاييس وكتابتها. للاستخدام في شبكة محلية موثوقة فقط، ولا تعرّضه للإنترنت أبدًا."
+
+[he-il]
+name = "VictoriaMetrics"
+auth = "fe2131-art"
+descript = "VictoriaMetrics הוא מסד נתונים של סדרות זמן בקוד פתוח למדדי ניטור על ה-TerraMaster NAS שלך, עם ממשק אינטרנט מובנה (vmui) ו-API שאילתות תואם Prometheus. ארוז מתמונת המכולה הרשמית של VictoriaMetrics (Apache-2.0), מכולה אחת; הנתונים נשמרים בתיקיית הנתונים של TOS, לכן גבה אותה עם שאר נתוני ה-NAS. תקופת השמירה מוגדרת ל-12 חודשים. אין אימות והחיבור הוא HTTP לא מוצפן, כך שכל מי שיכול להגיע לפורט יכול לקרוא ולכתוב את כל המדדים. רק ב-LAN מהימן, לעולם אל תחשוף אותו לאינטרנט."

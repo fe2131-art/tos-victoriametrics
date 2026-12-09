@@ -1,0 +1,65 @@
+version: "3.8"
+
+services:
+  victoriametrics-fe2131art:
+    # Official VictoriaMetrics single-server image
+    # (victoriametrics/victoria-metrics on Docker Hub,
+    # the plain community tag, not an -enterprise tag),
+    # version-pinned.
+    image: victoriametrics/victoria-metrics:v1.158.0
+    container_name: victoriametrics-fe2131art
+    restart: unless-stopped
+    volumes:
+      # VictoriaMetrics' storage directory: all ingested
+      # time-series data lives here. Mounting the TOS
+      # data folder keeps it across restarts and
+      # upgrades. An empty data folder is safe: the
+      # server initializes its storage layout on first
+      # start. Back this folder up with the rest of the
+      # NAS data and keep it private.
+      - /Volume1/DockerAppData/victoriametrics-fe2131art/data:/victoria-metrics-data
+    # HTTP port only (8428 inside the container): the
+    # vmui web interface, the Prometheus-compatible
+    # query API and the ingestion endpoints are all
+    # served from this one port, so there is nothing
+    # else to publish (the single-port policy, same as
+    # the other apps).
+    ports:
+      - "18150:8428"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # No user: field — the image declares no User and
+    # its entrypoint is the server binary itself, so it
+    # runs as root as upstream ships it and can write
+    # the TOS data folder as created.
+    # Command flags are upstream-documented:
+    # -storageDataPath points storage at the mounted
+    # TOS data folder (spelled out instead of relying
+    # on the relative-path default), and
+    # -retentionPeriod=12 keeps 12 months of data
+    # instead of the upstream 1-month default, which
+    # suits a NAS (disclosed in the .lang).
+    # No authentication is configured: VictoriaMetrics
+    # ships with no auth by default (auth is the
+    # separate vmauth component, not included), so
+    # anyone who can reach the port can read and write
+    # all metrics over plain HTTP — trusted LAN only,
+    # never expose it to the internet (see the .lang,
+    # disclosed in all 26 languages). No credential is
+    # packaged.
+    command: ["-storageDataPath=/victoria-metrics-data", "-retentionPeriod=12"]
+    healthcheck:
+      # No built-in HEALTHCHECK in the image config.
+      # The probe uses the image's own wget against the
+      # documented /health endpoint, which answers 200
+      # while the server is up.
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8428/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18150
+    protocol: http
