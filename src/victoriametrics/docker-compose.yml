@@ -8,15 +8,17 @@ services:
     # version-pinned.
     image: victoriametrics/victoria-metrics:v1.158.0
     container_name: __APP_ID__
+    # Non-root (V1 remediation 2026-12-14): runs as 1000:1000.
+    user: "1000:1000"
     restart: unless-stopped
+    # VictoriaMetrics' storage directory: all ingested
+    # time-series data lives here. Mounting the TOS
+    # data folder keeps it across restarts and
+    # upgrades. An empty data folder is safe: the
+    # server initializes its storage layout on first
+    # start. Back this folder up with the rest of the
+    # NAS data and keep it private.
     volumes:
-      # VictoriaMetrics' storage directory: all ingested
-      # time-series data lives here. Mounting the TOS
-      # data folder keeps it across restarts and
-      # upgrades. An empty data folder is safe: the
-      # server initializes its storage layout on first
-      # start. Back this folder up with the rest of the
-      # NAS data and keep it private.
       - /Volume1/DockerAppData/__APP_ID__/data:/victoria-metrics-data
     # HTTP port only (8428 inside the container): the
     # vmui web interface, the Prometheus-compatible
@@ -28,7 +30,7 @@ services:
       - "18150:8428"
     environment:
       - TZ=${TZ:-Asia/Shanghai}
-    # No user: field — the image declares no User and
+    # V1 remediation 2026-12-14: user: now set explicitly in this file (previously no user field) — the image declares no User and
     # its entrypoint is the server binary itself, so it
     # runs as root as upstream ships it and can write
     # the TOS data folder as created.
